@@ -86,21 +86,21 @@
       <p><b>Job Search & Employer Platform</b><br>
       A cross-platform Flutter application designed for job seekers and employers.</p>
       <p><i>Tech: Flutter · Dart · BLoC · REST API · Clean Architecture</i></p>
-      <a href="#">GitHub Repo</a> · <a href="#">Project Demo / Files</a>
+      <a href="https://github.com/AhmedSameh76/Graduation-Project-_workfy">GitHub Repo</a>
     </td>
     <td width="33%" valign="top">
       <h4>🩺 Doc Doc</h4>
       <p><b>Doctor Appointment Booking App</b><br>
       A Flutter application for booking appointments with doctors.</p>
       <p><i>Tech: Flutter · Dart · RxDart · REST API · Firebase · Supabase</i></p>
-      <a href="#">GitHub Repo</a>
+      <a href="https://github.com/AhmedSameh76/Doc-Doc-App">GitHub Repo</a>
     </td>
     <td width="33%" valign="top">
       <h4>🎵 MusicHub</h4>
       <p><b>Music Application</b><br>
       A Flutter music application with Supabase backend integration.</p>
       <p><i>Tech: Flutter · Dart · Cubit · Supabase</i></p>
-      <a href="#">GitHub Repo</a>
+      <a href="https://github.com/AhmedSameh76/Musichub_Supabase">GitHub Repo</a>
     </td>
   </tr>
 </table>

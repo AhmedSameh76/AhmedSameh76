@@ -1,20 +1,21 @@
-# 👋 Hi, I'm Ahmed Sameh
+<h1 align="center">
+  👋 Hi there, I'm 
+  <span style="color:#6C63FF;">Ahmed Sameh</span>
+</h1>
 
-### Flutter Developer | Mobile Application Developer
-
-<p align="center">
-  <img src="./github-banner.png" alt="Ahmed Sameh - Flutter Developer" width="100%" />
-</p>
+<h3 align="center">
+  Flutter Developer | Mobile Application Developer
+</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/ahmed-sameh-b10a51320/">
-    <img src="https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+    <img src="https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white">
   </a>
   <a href="https://github.com/AhmedSameh76">
-    <img src="https://img.shields.io/badge/GitHub-AhmedSameh76-181717?style=for-the-badge&logo=github&logoColor=white" />
+    <img src="https://img.shields.io/badge/GitHub-AhmedSameh76-181717?style=for-the-badge&logo=github&logoColor=white">
   </a>
   <a href="mailto:ahmedameh76@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/Contact-Email-E53935?style=for-the-badge&logo=gmail&logoColor=white">
   </a>
 </p>
 
@@ -67,98 +68,55 @@ I enjoy turning ideas and Figma designs into responsive mobile applications with
 
 ## 📱 Featured Projects
 
-### 🔹 Workfy
+### 💼 Workfy
 
-**Job Search & Employer Platform**
-
-A cross-platform Flutter application designed for job seekers and employers.
-
-**Features**
-- 🔐 Authentication
-- 💼 Job listings
-- 👤 Job seeker profiles
-- 🏢 Employer functionality
-- 👥 Candidate management
-- 🔌 REST API integration
-- 🧩 BLoC state management
-- 🏗️ Clean Architecture
+Job Search & Employer Platform built with Flutter.
 
 **Tech:** Flutter • Dart • BLoC • REST API • Clean Architecture
 
-🔗 **Repository:**  
-https://github.com/AhmedSameh76/Graduation-Project-_workfy
+🔗 [GitHub Repository](https://github.com/AhmedSameh76/Graduation-Project-_workfy)
 
-🔗 **Project Demo / Files:**  
-https://drive.google.com/file/d/1f1X7ZdHMshqN5WZcjXNGCqKJF_vg3ao2/view?usp=drive_link
+🔗 [Project Files](https://drive.google.com/file/d/1f1X7ZdHMshqN5WZcjXNGCqKJF_vg3ao2/view?usp=drive_link)
 
 ---
 
-### 🔹 Doc Doc
+### 🩺 Doc Doc
 
-**Doctor Appointment Booking Application**
-
-A Flutter mobile application focused on doctor discovery and appointment booking.
+Doctor Appointment Booking Application built with Flutter.
 
 **Tech:** Flutter • Dart • BLoC/Cubit • REST API • Firebase • Supabase
 
-🔗 **Repository:**  
-https://github.com/AhmedSameh76/Doc-Doc-App
+🔗 [GitHub Repository](https://github.com/AhmedSameh76/Doc-Doc-App)
 
 ---
 
-### 🔹 MusicHub
+### 🎵 MusicHub
 
-**Music Application**
-
-A Flutter music application built with Supabase backend integration.
+Music application built with Flutter and Supabase.
 
 **Tech:** Flutter • Dart • Cubit • Supabase
 
-🔗 **Repository:**  
-https://github.com/AhmedSameh76/Musichub_Supabase
-
----
-
-### 🔹 E-Commerce App
-
-Mobile e-commerce application developed with Flutter.
-
-**Tech:** Flutter • Dart • REST API • Responsive UI
-
----
-
-### 🔹 Note App
-
-Mobile note-taking application built with Flutter.
-
-**Tech:** Flutter • Dart • State Management
+🔗 [GitHub Repository](https://github.com/AhmedSameh76/Musichub_Supabase)
 
 ---
 
 ## 🎓 Education
 
-**B.Sc. in Computer Science**
+**B.Sc. in Computer Science & Artificial Intelligence**
 
 Faculty of Computers & Artificial Intelligence  
-Beni-Suef University — 2026
+2022 – 2026
 
 ---
 
-## 📫 Contact
+## 📄 CV
 
-📧 **Email:** ahmedameh76@gmail.com
-
-💼 **LinkedIn:**  
-https://www.linkedin.com/in/ahmed-sameh-b10a51320/
-
-💻 **GitHub:**  
-https://github.com/AhmedSameh76
-
-📄 **CV:**  
-https://drive.google.com/file/d/1f1X7ZdHMshqN5WZcjXNGCqKJF_vg3ao2/view?usp=drive_link
+[View My CV](https://drive.google.com/file/d/1f1X7ZdHMshqN5WZcjXNGCqKJF_vg3ao2/view?usp=drive_link)
 
 ---
 
-## ⭐ Thanks for visiting my profile!
+## 📫 Connect With Me
 
-Feel free to explore my repositories and projects.
+- 💼 [LinkedIn](https://www.linkedin.com/in/ahmed-sameh-b10a51320/)
+- 💻 [GitHub](https://github.com/AhmedSameh76)
+- 📧 [Email](mailto:ahmedameh76@gmail.com)

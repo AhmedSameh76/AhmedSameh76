@@ -28,6 +28,8 @@ I'm a Computer Science and Artificial Intelligence graduate focused on building 
 - Clean Architecture
 - SOLID Principles
 - OOP
+- MVVM
+- GetX
 
 **Backend & APIs**
 - REST APIs
@@ -53,9 +55,6 @@ Job search and employer platform built with Flutter, BLoC, REST APIs, and Clean 
 
 #### Doctor Appointment Booking App
 Flutter mobile application for booking appointments with doctors using REST APIs, Firebase, and Supabase.
-
-#### LinkedIn Clone – Job Search App
-Flutter application featuring authentication, job listings, job search, and profile management.
 
 ### 📫 Connect With Me
 

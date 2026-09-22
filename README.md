@@ -25,7 +25,7 @@
     <td width="60%" valign="top">
 
 - 📱 Mobile developer specializing in cross-platform and native applications
-- 🎯 My exceptional discipline drives excellence in everything I build
+- 🎯 Flutter Developer focused on production-ready mobile applications, REST APIs, Firebase/Supabase, and clean architecture
 - 🚀 Currently working on expanding my Flutter portfolio
 - 📚 Learning advanced state management and app architecture
 - 🤝 Looking to collaborate on innovative mobile projects
